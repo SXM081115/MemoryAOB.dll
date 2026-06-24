@@ -29,8 +29,6 @@ public static class MemHelper
     {
         if (string.IsNullOrEmpty(bytestr))
             return string.Empty;
-
-        // 转换为大写
         string upperStr = bytestr.ToUpper();
 
         // 如果长度为奇数，在最前面补0
