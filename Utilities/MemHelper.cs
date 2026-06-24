@@ -36,7 +36,7 @@ public static class MemHelper
             upperStr = "0" + upperStr;
         }
 
-        // 每两个字符添加一个空格
+        // 两个字符添加一个空格
         StringBuilder result = new StringBuilder();
         for (int i = 0; i < upperStr.Length; i += 2)
         {
