@@ -30,8 +30,7 @@ public static class MemHelper
         if (string.IsNullOrEmpty(bytestr))
             return string.Empty;
         string upperStr = bytestr.ToUpper();
-
-        // 如果长度为奇数，在最前面补0
+        
         if (upperStr.Length % 2 == 1)
         {
             upperStr = "0" + upperStr;
